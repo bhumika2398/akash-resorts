@@ -51,20 +51,27 @@ export default function StayBooking({ stay }: { stay: Stay }) {
     then();
   };
 
+  const lines = preview?.lines ?? [];
+
   return (
-    <div className="booking-box panel">
-      <p className="rate">
-        <strong>{rupees(stay.rate)}</strong> a night
+    <div className="booking-box panel resbox" data-avoid-float>
+      <div>
+        <p className="book-rate">
+          <strong>{rupees(stay.rate)}</strong> a night
+        </p>
         {stay.staycation && (
-          <small>{rupees(stay.staycation)} for one night with an activity package</small>
+          <p className="book-deal">
+            {rupees(stay.staycation)} for one night with an activity package
+          </p>
         )}
-      </p>
-      <div className="field-pair">
-        <label className="field">
+      </div>
+
+      <div className="book-grid">
+        <label className="book-cell">
           <span>Check-in</span>
           <input type="date" value={checkIn} min={today} onChange={(e) => setIn(e.target.value)} />
         </label>
-        <label className="field">
+        <label className="book-cell">
           <span>Check-out</span>
           <input
             type="date"
@@ -73,23 +80,26 @@ export default function StayBooking({ stay }: { stay: Stay }) {
             onChange={(e) => setOut(e.target.value)}
           />
         </label>
+        <div className="book-cell">
+          <Stepper
+            label="Guests"
+            hint={stay.occupancy}
+            value={guests}
+            options={stay.sizes}
+            onChange={setGuests}
+          />
+        </div>
+        <div className="book-cell">
+          <Stepper
+            label="Extra beds"
+            hint={`${rupees(EXTRA_BED)} each`}
+            value={extraBeds}
+            max={guests}
+            onChange={setBeds}
+          />
+        </div>
       </div>
-      <div className="steppers">
-        <Stepper
-          label="Guests"
-          hint={stay.occupancy}
-          value={guests}
-          options={stay.sizes}
-          onChange={setGuests}
-        />
-        <Stepper
-          label="Extra beds"
-          hint={`${rupees(EXTRA_BED)} per person`}
-          value={extraBeds}
-          max={guests}
-          onChange={setBeds}
-        />
-      </div>
+
       <details className="fold">
         <summary>
           Add-ons
@@ -97,14 +107,16 @@ export default function StayBooking({ stay }: { stay: Stay }) {
         </summary>
         <AddonPicker value={addons} onChange={setAddons} compact />
       </details>
-      <div className="lines" aria-live="polite">
-        {preview?.lines.map((line) => (
-          <p key={line.label}>
-            <span>{line.label}</span>
-            <span>{rupees(line.amount)}</span>
-          </p>
-        ))}
-        <p className="total">
+
+      <div className="book-total" aria-live="polite">
+        {lines.length > 1 &&
+          lines.map((line) => (
+            <p key={line.label} className="book-line">
+              <span>{line.label}</span>
+              <span>{rupees(line.amount)}</span>
+            </p>
+          ))}
+        <p className="book-sum">
           <span>
             Estimate{!nights && " for one night"}
             <small>Confirmed by the resort</small>
@@ -112,14 +124,16 @@ export default function StayBooking({ stay }: { stay: Stay }) {
           <strong>{rupees(preview?.total ?? 0)}</strong>
         </p>
       </div>
-      <div role="alert">
-        {tried && problems.map((p) => (
-          <p key={p} className="warn">
-            {p}
-          </p>
-        ))}
+
+      <div role="alert" className="book-warn">
+        {tried &&
+          problems.map((p) => (
+            <p key={p} className="warn">
+              {p}
+            </p>
+          ))}
       </div>
-      <div className="actions" data-avoid-float>
+      <div className="actions">
         <button type="button" className="btn btn-line" onClick={() => send(() => setDrawer(true))}>
           Add to cart
         </button>

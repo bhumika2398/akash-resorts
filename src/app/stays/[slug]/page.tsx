@@ -61,9 +61,12 @@ export default async function StayPage({ params }: PageProps<"/stays/[slug]">) {
               eager
               thumbs
             />
+            <a href="#book" className="btn btn-solid book-jump">
+              Check dates and book
+            </a>
             <StayDetails stay={stay} />
           </div>
-          <aside className="detail-side" aria-label={`Book ${stay.name}`}>
+          <aside id="book" className="detail-side" aria-label={`Book ${stay.name}`} data-lenis-prevent>
             <StayBooking stay={stay} />
           </aside>
         </div>
