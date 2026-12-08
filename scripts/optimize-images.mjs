@@ -7,6 +7,7 @@ import { existsSync, mkdirSync, readdirSync, readFileSync, statSync, writeFileSy
 import path from "node:path";
 import sharp from "sharp";
 import { extendHero } from "./hero-extend.mjs";
+import { wideWater } from "./water-wide.mjs";
 import { fillPool } from "./pool-water.mjs";
 
 const SRC = "public/images";
@@ -352,6 +353,15 @@ const house = stay("maison de verre/mdv1.png");
 for (const [id, shape] of [["hero-house-wide", "wide"], ["hero-house-tall", "tall"]]) {
   manifest[id] = { ...(await save(id, sharp(await extendHero(house, shape, `${OUT}/mango-lawn.webp`)), 80)), alt: manifest["glass-house-exterior"].alt };
 }
+// The welcome screen (the owner's water picture) and the wide view between sections, kept sharp.
+const water = bg("bg5.jpg");
+manifest["landing-water"] = { ...(await save("landing-water", sharp(water), 90)), alt: "" };
+manifest["landing-water-wide"] = { ...(await save("landing-water-wide", sharp(await wideWater(water)), 90)), alt: "" };
+manifest["vista-dusk"] = {
+  ...(await save("vista-dusk", sharp(mood("dusk-hills")), 90)),
+  alt: "A rose-coloured evening sky over hills and calm water",
+};
+
 manifest["about-bloom"] = {
   ...(await save("about-bloom", sharp("public/images/hero/bg9.jpeg").rotate(), 86)),
   alt: "Bougainvillea in bloom against the evening sun",

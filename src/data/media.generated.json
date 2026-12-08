@@ -538,6 +538,27 @@
     "blur": "data:image/webp;base64,UklGRq4AAABXRUJQVlA4IKIAAACwBACdASoQACEAPu1cqE2ppKOiNVgIATAdiWwAnTKAJbAtB4994BncfEpqBflsAP6NeoZglUSd+AgptGbngrMB7JL3360GPuZkjFJ8JctGHbnPV479MwBBYe5PqK5gbXyLrIefr3Au2m+jWWnbxicvhum2RM/FnLeSdZmI2c7IRzbGBU6G0lxkNV2eRiI3T96DAfp0VZk0eHHKLZd3nYGOwAA=",
     "alt": "Maison de Verre, a tall A-frame glass house with a dark tiled roof under a blue sky"
   },
+  "landing-water": {
+    "src": "/media/landing-water.webp",
+    "width": 736,
+    "height": 1308,
+    "blur": "data:image/webp;base64,UklGRpoAAABXRUJQVlA4II4AAAAwBACdASoQABwAPu1iqU2ppaOiMAgBMB2JZQCw8agBmO8ZJj4YRdkOIAAA/s2ePF2mjpO3/fT/cP8wNleoT5U4ucn8Uo0c0yVLPrrOCMqVnRLJssWZ4BPX7GNdjl0cz65qQXU2DNUETDkBaX2JITNrziMqW6GTRPeAEcITqxeNqexHIkAFjwAJGHhgAAAA",
+    "alt": ""
+  },
+  "landing-water-wide": {
+    "src": "/media/landing-water-wide.webp",
+    "width": 1808,
+    "height": 1040,
+    "blur": "data:image/webp;base64,UklGRlAAAABXRUJQVlA4IEQAAADwAQCdASoQAAkAA4BaJYwCdAD0ZsuygYAA/uzFiMhs18R36aVa3EFW1nr5xDPcOBRwKhOV8UhkPVrKkjruOvMHwxAAAA==",
+    "alt": ""
+  },
+  "vista-dusk": {
+    "src": "/media/vista-dusk.webp",
+    "width": 1920,
+    "height": 1295,
+    "blur": "data:image/webp;base64,UklGRlAAAABXRUJQVlA4IEQAAADwAQCdASoQAAsAA4BaJYwCdAEfkNcvH+AA/mpftRWYZN3rPlQhPeV43r2MlxV/SiemVuytCSXLsSIAmRADuhG1KVgAAA==",
+    "alt": "A rose-coloured evening sky over hills and calm water"
+  },
   "about-bloom": {
     "src": "/media/about-bloom.webp",
     "width": 720,

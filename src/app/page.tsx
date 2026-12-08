@@ -62,10 +62,10 @@ export default function HomePage() {
       </section>
 
       <section className="vista">
-        <Photo id="lake-pink-dusk" sizes="100vw" parallax />
+        <Photo id="vista-dusk" quality={90} sizes="100vw" parallax />
         <div className="vista-text">
-          <h2>Evenings belong to the lake</h2>
-          <p>Still water, a wooded hill and the sky turning pink.</p>
+          <h2>Evenings by the water</h2>
+          <p>Still water, soft light and a sky turning rose.</p>
         </div>
       </section>
 

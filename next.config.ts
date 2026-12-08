@@ -37,7 +37,7 @@ const nextConfig: NextConfig = {
   poweredByHeader: false,
   images: {
     formats: ["image/avif", "image/webp"],
-    qualities: [45, 60, 75],
+    qualities: [45, 60, 75, 90],
     minimumCacheTTL: 60 * 60 * 24 * 30,
   },
   async redirects() {

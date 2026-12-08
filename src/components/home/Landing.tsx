@@ -1,11 +1,16 @@
 "use client";
 
-import Image from "next/image";
+import Image, { getImageProps } from "next/image";
 import { useEffect, useRef, useState } from "react";
 import Icon from "@/components/ui/Icon";
 import { media } from "@/data/media";
 
 const KEY = "alr-welcomed";
+
+// A tall picture for phones, a wide one for everything else.
+const shared = { alt: "", sizes: "100vw", quality: 90, loading: "eager" } as const;
+const tall = getImageProps({ ...shared, src: media("landing-water").src, width: 736, height: 1308 }).props;
+const wide = getImageProps({ ...shared, src: media("landing-water-wide").src, width: 1808, height: 1040 }).props;
 
 /**
  * The welcome screen. It shows once per visit, before the home page, and leaves
@@ -13,7 +18,6 @@ const KEY = "alr-welcomed";
  */
 export default function Landing() {
   const [state, setState] = useState<"open" | "leaving" | "gone">("open");
-  const view = media("hero-poster");
   const button = useRef<HTMLButtonElement>(null);
 
   useEffect(() => {
@@ -41,7 +45,10 @@ export default function Landing() {
   return (
     <div className="landing" data-leaving={state === "leaving"} data-lenis-prevent>
       <div className="landing-picture">
-        <Image src={view.src} alt="" fill sizes="100vw" quality={75} loading="eager" />
+        <picture>
+          <source media="(min-aspect-ratio: 4/5)" srcSet={wide.srcSet} sizes="100vw" />
+          <img {...tall} alt="" />
+        </picture>
       </div>
       <div className="landing-words">
         <Image src="/icons/logo-light.svg" alt="" width={230} height={55} unoptimized />

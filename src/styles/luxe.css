@@ -1479,3 +1479,198 @@
     outline-offset: -4px;
   }
 }
+
+/* Welcome screen over the water, and the stay page */
+@layer components {
+  .landing-picture picture,
+  .landing-picture img {
+    display: block;
+    width: 100%;
+    height: 100%;
+  }
+  .landing::after {
+    background: radial-gradient(ellipse at 50% 48%, rgb(5 14 24 / 0.68), rgb(5 14 24 / 0.2) 70%);
+  }
+  .landing-title {
+    color: #fbf4e6;
+    text-shadow: 0 4px 30px rgb(0 0 0 / 0.6);
+  }
+  .landing-place {
+    color: #ecd3a4;
+    letter-spacing: 0.24em;
+    text-transform: uppercase;
+    font-size: 0.82rem;
+  }
+
+  .stay-info {
+    display: grid;
+    grid-template-columns: minmax(0, 1fr);
+    gap: 0.9rem;
+  }
+  .stay-tabs {
+    display: flex;
+    justify-self: start;
+    max-width: 100%;
+    overflow-x: auto;
+    padding: 0.3rem;
+    border-radius: 999px;
+    background: var(--linen);
+    scrollbar-width: none;
+  }
+  .stay-tabs button {
+    position: relative;
+    padding: 0.55rem 1.1rem;
+    border-radius: 999px;
+    white-space: nowrap;
+    font-weight: 600;
+    font-size: 0.92rem;
+    cursor: pointer;
+  }
+  .stay-tabs button > span:last-child {
+    position: relative;
+  }
+  .stay-tabs button[aria-selected="true"] {
+    color: #fff;
+  }
+  .stay-panel-card {
+    display: grid;
+    gap: 1.1rem;
+    padding: clamp(1.2rem, 3vw, 2rem);
+    border-radius: 22px;
+    background: var(--paper);
+    box-shadow: 0 24px 50px -38px rgb(46 46 42 / 0.55);
+  }
+  .stay-panel-card[hidden] {
+    display: none;
+  }
+  .stay-panel-card h2 {
+    font-size: 1.9rem;
+    line-height: 1.1;
+  }
+  .stay-panel-card h3 {
+    font-size: 1.25rem;
+  }
+  .stay-panel-card .about-text {
+    max-width: 38em;
+    margin-top: -0.4rem;
+    color: var(--muted);
+    line-height: 1.75;
+  }
+  .spec {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(150px, 1fr));
+    gap: 1.2rem 1.5rem;
+    padding: 1.2rem 1.35rem;
+    border-radius: 16px;
+    background: var(--cream);
+  }
+  .spec dt {
+    font-size: 0.72rem;
+    letter-spacing: 0.12em;
+    text-transform: uppercase;
+    color: var(--muted);
+  }
+  .spec dd {
+    margin-top: 0.2rem;
+    font-family: var(--font-display), serif;
+    font-size: 1.35rem;
+    font-weight: 700;
+    line-height: 1.25;
+  }
+  .stay-panel-card .icons-row {
+    gap: 0.7rem 1.4rem;
+  }
+  .groups {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(170px, 1fr));
+    gap: 0.75rem;
+  }
+  .groups > div {
+    padding: 1.1rem 1.25rem;
+    border-radius: 16px;
+    background: var(--cream);
+  }
+  .groups ul {
+    display: grid;
+    gap: 0.3rem;
+    margin-top: 0.5rem;
+    list-style: none;
+    font-size: 0.93rem;
+  }
+  .stay-panel-card .addons legend {
+    position: absolute;
+    clip-path: inset(50%);
+    width: 1px;
+    height: 1px;
+    overflow: hidden;
+  }
+  .stay-panel-card .addons.addons-tiles {
+    grid-template-columns: repeat(auto-fill, minmax(205px, 1fr));
+  }
+  .stay-panel-card .addons-tiles .chip span {
+    display: flex;
+    align-items: center;
+    gap: 0.55rem;
+    border-radius: 14px;
+    font-size: 0.9rem;
+  }
+  .stay-panel-card .addons-tiles em {
+    margin-left: auto;
+    white-space: nowrap;
+  }
+
+  .fold summary {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 0.5rem;
+    padding: 0.7rem 0.95rem;
+    border-radius: 12px;
+    background: var(--cream);
+    font-weight: 600;
+    font-size: 0.93rem;
+    list-style: none;
+    cursor: pointer;
+  }
+  .fold summary::-webkit-details-marker {
+    display: none;
+  }
+  .fold summary small {
+    margin-left: auto;
+    font-weight: 400;
+    color: var(--muted);
+  }
+  .fold summary::after {
+    content: "+";
+    font-size: 1.2rem;
+    line-height: 1;
+  }
+  .fold[open] summary::after {
+    content: "−";
+  }
+  .fold .addons {
+    padding-top: 0.7rem;
+  }
+  .fold .addons legend {
+    position: absolute;
+    clip-path: inset(50%);
+    width: 1px;
+    height: 1px;
+    overflow: hidden;
+  }
+}
+
+@layer components {
+  .spec {
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+  }
+  @media (max-width: 600px) {
+    .spec {
+      grid-template-columns: repeat(2, minmax(0, 1fr));
+    }
+  }
+  .landing .btn:focus-visible {
+    outline: 1px solid rgb(236 211 164 / 0.7);
+    outline-offset: 5px;
+  }
+}

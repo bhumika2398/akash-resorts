@@ -90,7 +90,13 @@ export default function StayBooking({ stay }: { stay: Stay }) {
           onChange={setBeds}
         />
       </div>
-      <AddonPicker value={addons} onChange={setAddons} compact />
+      <details className="fold">
+        <summary>
+          Add-ons
+          <small>{addons.length ? `${addons.length} chosen` : "price on request"}</small>
+        </summary>
+        <AddonPicker value={addons} onChange={setAddons} compact />
+      </details>
       <div className="lines" aria-live="polite">
         {preview?.lines.map((line) => (
           <p key={line.label}>
