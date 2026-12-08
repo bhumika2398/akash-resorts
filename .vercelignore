@@ -1,0 +1,2 @@
+# Heavy originals stay local; the site serves the copies in public/media and public/videos.
+public/images

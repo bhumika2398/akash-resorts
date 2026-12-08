@@ -1,0 +1,576 @@
+{
+  "lake-dusk-fronds": {
+    "src": "/media/lake-dusk-fronds.webp",
+    "width": 2000,
+    "height": 1125,
+    "blur": "data:image/webp;base64,UklGRlYAAABXRUJQVlA4IEoAAACwAQCdASoQAAkAA4BaJZQCw7Dp+uZAAPZHRNJkvgzAR8UecLefsjDfZYRjB3KnILUxtcaThdT1f4LgJzVCjo1yJ71wzXAv1IAAAA==",
+    "alt": "Palm fronds framing the still lake and a dark hill ridge at dusk"
+  },
+  "lake-sunset-hills": {
+    "src": "/media/lake-sunset-hills.webp",
+    "width": 2000,
+    "height": 1125,
+    "blur": "data:image/webp;base64,UklGRlgAAABXRUJQVlA4IEwAAADwAQCdASoQAAkAA4BaJYgCdAEegXgft6AAzi1yybTeZUb5+5bHKH50Cte1P9zo7QHO2K1R+dH8XTiJQoXnfEi+zMAB6DIsWghAPAAA",
+    "alt": "Golden evening sky over the lake, with a wooded hill and a boat near the far shore"
+  },
+  "lake-palms": {
+    "src": "/media/lake-palms.webp",
+    "width": 1125,
+    "height": 2000,
+    "blur": "data:image/webp;base64,UklGRpgAAABXRUJQVlA4IIwAAABQBACdASoQABwAPu1iqU2ppaOiMAgBMB2JYwDE2CHqMGBrDV4l0a+50MgAAP7sQUZyrVwNsAlDAbLBYhSllWg6g8dZkGOZUR6aXHwYnSmV7jmr02CLgsm3brv/KiS7R+FsETCTfvH19aq/3jjRkG2P4Jvp7Mxh3Rz8v9URIp/B4PrEgfN+jsbqTpoAAA==",
+    "alt": "The lake and a low green hill seen through hanging coconut palm leaves"
+  },
+  "lake-reflections": {
+    "src": "/media/lake-reflections.webp",
+    "width": 1125,
+    "height": 2000,
+    "blur": "data:image/webp;base64,UklGRpAAAABXRUJQVlA4IIQAAAAwBACdASoQABwAPu1iqU2ppaQiMAgBMB2JZwAD5RIPDuNyP/Unqw44FcAA/tfBmQxviurSnP+zA0Q69qLBt3r0BYeqrbsMphUYdDda1346K7IYsmZz/bt+e+VW/tzzr7F26Rh8H8c5fiwLr3YAxUmEf10r1r7sRHzdshzAcpQrptXDAAA=",
+    "alt": "Reeds and resting water birds reflected in the pale evening lake"
+  },
+  "lake-pink-dusk": {
+    "src": "/media/lake-pink-dusk.webp",
+    "width": 1125,
+    "height": 2000,
+    "blur": "data:image/webp;base64,UklGRowAAABXRUJQVlA4IIAAAAAQBACdASoQABwAPu1iqU2ppaOiMAgBMB2JaACdOUAAqCN1wUn2xqKUAAD+wj8AuliIieg2XpYYwv4dxNLQDNHz7vgk3aYgw0h8/amaWIAhN7yfmyku6zaqLEj5SLBsjprFfrYE8fH5fPvV+4E6cLatvhLDJmbS2uOAja+G4IYAAA==",
+    "alt": "Pink and violet dusk settling over the lake and its grassy edge"
+  },
+  "palm-grove": {
+    "src": "/media/palm-grove.webp",
+    "width": 2000,
+    "height": 1125,
+    "blur": "data:image/webp;base64,UklGRlAAAABXRUJQVlA4IEQAAADQAQCdASoQAAkAA4BaJYwCsAD7IpN0AADif7YY+lWnfFhOf4gx24jZ+eN6DkaI61MRsCH5i4DK9tOXLr8Uaj8iDAAAAA==",
+    "alt": "Coconut palms and a mango tree on red earth, with the lake just beyond"
+  },
+  "stone-steps": {
+    "src": "/media/stone-steps.webp",
+    "width": 2000,
+    "height": 1991,
+    "blur": "data:image/webp;base64,UklGRmYAAABXRUJQVlA4IFoAAAAQAgCdASoQABAAA4BaJZACdADp9Jm7K0lwAPlLQMHmbj+a3cxwaE8wCh1DrSRnyzk1YE7CrtaEr2wdTy1s/gb8HICXGZKcGg3E5zwAVRHQtLxFRBBu8iKwAAA=",
+    "alt": "Stone steps climbing between a palm trunk and dense green trees"
+  },
+  "mango-lawn": {
+    "src": "/media/mango-lawn.webp",
+    "width": 1125,
+    "height": 2000,
+    "blur": "data:image/webp;base64,UklGRm4AAABXRUJQVlA4IGIAAADQAwCdASoQABwAPu1kqU2ppaOiMAgBMB2JQBhQAweh11RLVWLc/DAA/uNFi2evvXtSNLRDZ3oR07L5+AwxN/rZK7JZ9xKHN55lg1Zrs6Xt08Sv/W/kh3r4fDws37WmzoAAAA==",
+    "alt": "A shaded lawn beneath low mango branches"
+  },
+  "ropes-palms": {
+    "src": "/media/ropes-palms.webp",
+    "width": 1125,
+    "height": 2000,
+    "blur": "data:image/webp;base64,UklGRqYAAABXRUJQVlA4IJoAAACwAwCdASoQABwAPu1iqU2ppaOiMAgBMB2JQBOgAuwIJBHskO9JAAD+w/wu6kAqs3NRkqwO79C2T5MKFMytQHTxWXgO2ovlOq47T5Xtwgkx3XbJvm5N318I4DzUrOez7iATM0jxeWmVS9L3z+AZF7FIo7Y7gMmgsb84Oo3NXkyJ90hB+r9xQv5Peoh+32OUgQfnCjnSCjY4AAAA",
+    "alt": "Rope course lines strung between tall palms against the evening sky"
+  },
+  "garden-path": {
+    "src": "/media/garden-path.webp",
+    "width": 2000,
+    "height": 1500,
+    "blur": "data:image/webp;base64,UklGRlwAAABXRUJQVlA4IFAAAADQAQCdASoQAAwAA4BaJQBOgCFlsMgBgAD+72JDbbsae/h3e0f/38iWwPLpwdBpK4QY4pFxUBtGIVxpKdAVwy9ZNg8lNQlkmInBQjFzBLYAAA==",
+    "alt": "A red-earth path through the garden, shaded by mango and palm trees"
+  },
+  "rope-bridge": {
+    "src": "/media/rope-bridge.webp",
+    "width": 1500,
+    "height": 2000,
+    "blur": "data:image/webp;base64,UklGRnoAAABXRUJQVlA4IG4AAACwAwCdASoQABUAPu1iqU2ppaOiMAgBMB2JYgC7ABiUlxSULRhUnAD8dMgjvCOByb1hAV0ZtdCqm1pAACGMHH54PhYCE524aD3N3seXUqqZTAtpSxdGKWz+fQ8T56cJzh90zQ3raCJO9baIo2LAAA==",
+    "alt": "A bridge of separate wooden planks hung on ropes between palms and young trees"
+  },
+  "rouge-exterior": {
+    "src": "/media/rouge-exterior.webp",
+    "width": 1195,
+    "height": 896,
+    "blur": "data:image/webp;base64,UklGRmQAAABXRUJQVlA4IFgAAADQAQCdASoQAAwAA4BaJZgCdAC2zNS3wAD+0gK2KSK8bZkkNkwQrHNlbNciAHfU14jtSVmIk3wTm9JNVFWGX9Xw0xFLadAl8crIzhFOyaNERrWvrZ+70AAA",
+    "alt": "La Maison Rouge, red brick under a Mangalore tile roof behind a mango tree"
+  },
+  "rouge-bedroom": {
+    "src": "/media/rouge-bedroom.webp",
+    "width": 896,
+    "height": 1195,
+    "blur": "data:image/webp;base64,UklGRqAAAABXRUJQVlA4IJQAAAAwBACdASoQABUAPu1iqU2ppaOiMAgBMB2JQBYdu4APU9UH1yIEw7vNYoAA+gnf1jV5tBwuU81XzIs+HfPIfRAelUrbBr9G0fRe4+34zDuEttrhyqffISjUYlQ/gK3wqvISUpFON8yKf/P41vd3WYmHhQvy5jB3ZTW+Chs371nulMt3i8+q0kku6Cm9fEKF+cpcAAAA",
+    "alt": "La Maison Rouge bedroom with a white double bed, brick walls and a tiled roof overhead"
+  },
+  "rouge-table": {
+    "src": "/media/rouge-table.webp",
+    "width": 896,
+    "height": 1195,
+    "blur": "data:image/webp;base64,UklGRogAAABXRUJQVlA4IHwAAAAwBACdASoQABUAPu1iqU2ppaOiMAgBMB2JZACdMoADE3utKwIlOC3THYAA/rsMJ6egHphCq2OvVXnkZB0bK1tFSocRPIFXC9yvfp3gHi8J48eH6uNWtBuJObeTuxWjmGDksYhY29mgb/4/wbnh/ma7TjMG28jY5HdGAAAA",
+    "alt": "A round wooden table with two chairs inside brick-walled La Maison Rouge"
+  },
+  "rouge-night": {
+    "src": "/media/rouge-night.webp",
+    "width": 1086,
+    "height": 1448,
+    "blur": "data:image/webp;base64,UklGRoYAAABXRUJQVlA4IHoAAABwBACdASoQABUAPu1iqU2ppaOiMAgBMB2JbACdMoMYAEJVAneM/sJDDyqJwAD+6PG8Y/sVf7r6JpM0yVmNOE3OccchPNXvfyyO3RYbEQnlHXfrpUoYZ4szzI+tf1m59Ywn+O9fGURXOc0Vwg6bk3YtmsM/6Kn0DAAAAA==",
+    "alt": "La Maison Rouge at nightfall, its window and porch lamp glowing under dark palms"
+  },
+  "villa-exterior": {
+    "src": "/media/villa-exterior.webp",
+    "width": 1365,
+    "height": 768,
+    "blur": "data:image/webp;base64,UklGRlIAAABXRUJQVlA4IEYAAADQAQCdASoQAAkAA4BaJYgC7ACRvzw6AAD9uqq9xojDlPfe8m138uloYIDxlB6NV7GMpIaG6iMi7QmTO2eb2fHjpZJ1gAAA",
+    "alt": "Le Rocher Villa raised on stilts above a rocky bank among mango and palm trees"
+  },
+  "glass-house-exterior": {
+    "src": "/media/glass-house-exterior.webp",
+    "width": 1086,
+    "height": 1448,
+    "blur": "data:image/webp;base64,UklGRqIAAABXRUJQVlA4IJYAAADwAwCdASoQABUAPu1iqU2ppaOiMAgBMB2JbACdACKItAj83vKR3WC8APxUpfJCBvIdrbcZ2nUPSg3q0knW6evjexkQoC80385iT1cB2tyA5OYnii0NkIS2aJesS6oy0iqQG1DeOuzJvid54/Hgd0UiN/OAgXz8ZEGE1lNrPgonfdHxiXaZoPtfp47ZZz1V6Zj1mVAAAAA=",
+    "alt": "Maison de Verre, a tall A-frame glass house with a dark tiled roof under a blue sky"
+  },
+  "glass-house-interior": {
+    "src": "/media/glass-house-interior.webp",
+    "width": 1086,
+    "height": 1448,
+    "blur": "data:image/webp;base64,UklGRmgAAABXRUJQVlA4IFwAAADQAwCdASoQABUAPu1iqk2ppaQiMAgBMB2JQAALfVXWdyhvheCB8AAA/cxIh7Fkb9/VvoqIEBO/RBS1EqnbnI1HZ1QTM1qkzPKcvHv9gjQ6DayrHhsh+jonP+0AAA==",
+    "alt": "Inside Maison de Verre, a white bed facing a triangular window onto green fields and hills"
+  },
+  "food-dosa": {
+    "src": "/media/food-dosa.webp",
+    "width": 1380,
+    "height": 740,
+    "blur": "data:image/webp;base64,UklGRloAAABXRUJQVlA4IE4AAADQAQCdASoQAAkAA4BaJQBOgCE8HLNUwAD2cKnpfYs5bv/elVgdIWu8Q/Wc68LMwzPxc8qIBmXbVfk7oKFifCCqNfLpjxhhjq31yfeBsAA=",
+    "alt": "A crisp rolled dosa on a banana leaf with chutneys and sambar"
+  },
+  "food-idli": {
+    "src": "/media/food-idli.webp",
+    "width": 1408,
+    "height": 768,
+    "blur": "data:image/webp;base64,UklGRlwAAABXRUJQVlA4IFAAAADQAQCdASoQAAkAA4BaJQBOgMXSgGySAADyOrweNnMJXUfzjxM6nGncnjzRTZhOPa/Cmgr+LPV4DEDdVdeRY2YQi6lc4txnR7FPfOXCqTAAAA==",
+    "alt": "Steamed idlis on a banana leaf with chutneys and sambar"
+  },
+  "food-biryani": {
+    "src": "/media/food-biryani.webp",
+    "width": 1408,
+    "height": 768,
+    "blur": "data:image/webp;base64,UklGRlYAAABXRUJQVlA4IEoAAAAwAgCdASoQAAkAA4BaJZgCdAEWgZ7oRdJMYAD+0Y7KzO+/9AqjM6oaoYuMb4Mo6OV50ZBgTfpHBy/Jwhpzoktuq8m0ZxWm2BvkAA==",
+    "alt": "Chicken biryani in a copper pot with a bowl of raita"
+  },
+  "food-starters": {
+    "src": "/media/food-starters.webp",
+    "width": 1408,
+    "height": 768,
+    "blur": "data:image/webp;base64,UklGRlwAAABXRUJQVlA4IFAAAAAQAgCdASoQAAkAA4BaJYgCdAEPCa+qy10AAP7mze67cXiuKVYETdDhU4wu4w5+Ef0gTzYaTgSAGoKWH8QT2RxM/Q1KvTsa572ySSZRaOGAAA==",
+    "alt": "A platter of grilled chicken and seafood skewers"
+  },
+  "food-pizza": {
+    "src": "/media/food-pizza.webp",
+    "width": 1408,
+    "height": 768,
+    "blur": "data:image/webp;base64,UklGRl4AAABXRUJQVlA4IFIAAADwAQCdASoQAAkAA4BaJYgCdAD2MdsyvdAA/qNvHZzNi9jgK7I1zuctxExTYzRTpCXyKfe+/hEE5zBsIZ4csJ4O6q+jV34Hi5sM8sl//rnkAAAA",
+    "alt": "A pizza with mozzarella and fresh basil"
+  },
+  "food-pasta": {
+    "src": "/media/food-pasta.webp",
+    "width": 1408,
+    "height": 768,
+    "blur": "data:image/webp;base64,UklGRmAAAABXRUJQVlA4IFQAAAAQAgCdASoQAAkAA4BaJZACdADiWeZ+oo4AAP5+n7QohnCrBj/IxDCLzHVq1VaidJmmulTEO33ozGdmcnrhgLZ/UVzZq6FJvhqMu4SgGgpS2qKGkAA=",
+    "alt": "Seafood pasta with prawns and clams in a blue bowl"
+  },
+  "food-noodles": {
+    "src": "/media/food-noodles.webp",
+    "width": 1195,
+    "height": 896,
+    "blur": "data:image/webp;base64,UklGRlgAAABXRUJQVlA4IEwAAADwAQCdASoQAAwAA4BaJZgCdADgy4gkTAAA/mfZoIjPZ83pTCR8G0bgdzsweWrLbEkEgIYaFlpxd8OYaxQQ+Z+N21tVqq0wmZ+qAAAA",
+    "alt": "Stir-fried noodles with vegetables and mushrooms"
+  },
+  "food-sushi": {
+    "src": "/media/food-sushi.webp",
+    "width": 597,
+    "height": 640,
+    "blur": "data:image/webp;base64,UklGRogAAABXRUJQVlA4IHwAAACwAwCdASoQABEAPu1iqU2ppaOiMAgBMB2JZACdABgPjtc1WLwxoADfTx2BZ+eUInSIe86PWR5PQpuBAVaOMNXVfrHYiZ8At21nclgkOf7XVAVjU6XZj2+3mXnPL0KhWy4helM8QsS5cimQPVSAZN+W6SgYG5iT5MkIAAAA",
+    "alt": "Sushi rolls and nigiri on a dark slate"
+  },
+  "food-hightea": {
+    "src": "/media/food-hightea.webp",
+    "width": 1408,
+    "height": 768,
+    "blur": "data:image/webp;base64,UklGRlgAAABXRUJQVlA4IEwAAADwAQCdASoQAAkAA4BaJQBOgMWbxeO/6hAA/ooV4c3rvj+PC+01Z2z/Dg5eCGcMOn/1vmC9X7klexlM+u9mVM1e7th02kQgfyHIAAAA",
+    "alt": "A tiered high tea stand beside a cooked breakfast on a wooden table"
+  },
+  "food-welcome": {
+    "src": "/media/food-welcome.webp",
+    "width": 1408,
+    "height": 768,
+    "blur": "data:image/webp;base64,UklGRmIAAABXRUJQVlA4IFYAAADQAQCdASoQAAkAA4BaJZACdADw/aexAAD+voVSbxNvLrI92+kcbe4Ae758anZd9dPMV5Qk49aWWtYX01/I56yfl8Lq7n53PMNIhinjOwz5MJ8nAdLAAA==",
+    "alt": "A chilled fruit welcome drink with mint and lemongrass"
+  },
+  "food-plates": {
+    "src": "/media/food-plates.webp",
+    "width": 1408,
+    "height": 768,
+    "blur": "data:image/webp;base64,UklGRmQAAABXRUJQVlA4IFgAAAAQAgCdASoQAAkAA4BaJQBOgCB2UtnI/lZAAP7uZOT0wvfqT7Is/BJAYdMDqXE2eoRdImqNHP45+UBZ1j+SPW6WuQerOemtc2l1ietpGGSCSP28O4tZZagA",
+    "alt": "Four plates: salmon, beetroot salad, vegetable ribbons and small bites"
+  },
+  "bonfire": {
+    "src": "/media/bonfire.webp",
+    "width": 1408,
+    "height": 768,
+    "blur": "data:image/webp;base64,UklGRk4AAABXRUJQVlA4IEIAAAAQAgCdASoQAAkAA4BaJQBOj+AC4/77xJYAAP7zD0QNBrCsGKTsAwEAxzpOzitAX+XH+4NFzvg4CVXCEM/0nqJhgAA=",
+    "alt": "A bonfire burning at dusk with benches around it"
+  },
+  "pool": {
+    "src": "/media/pool.webp",
+    "width": 1500,
+    "height": 2000,
+    "blur": "data:image/webp;base64,UklGRpoAAABXRUJQVlA4II4AAADwAwCdASoQABUAPu1iqU2ppaOiMAgBMB2JQBfnMZeYCTOPoSN5fCxwAP7mjRlt7TBcrKp5rDrqJWzYV8G2PkzLLTk87/AfhMJHT2rpXd9rVIWeqc/vk/vwqjAZ8iajvnWnGcVbwwUQMYDWD2ef/8diOWZqzijQGAXvo+XiUBNqd0Jxc8j014WQ0ZKFtgAA",
+    "alt": "The blue-tiled swimming pool and its steps among coconut palms"
+  },
+  "act-zipline": {
+    "src": "/media/act-zipline.webp",
+    "width": 1400,
+    "height": 1050,
+    "blur": "data:image/webp;base64,UklGRmYAAABXRUJQVlA4IFoAAAAwAgCdASoQAAwAA4BaJYgCdAYtfSSwv2DbgAD+vcaQGnRrB1DaKgyQAYsn4mUa0GfUawylYAvHHtW8xFhapGzZ2YKqz3M9CviDCUglu1xch9Dzxni4ZDYBtgA=",
+    "alt": "A person gliding along a zip line among trees"
+  },
+  "act-vine": {
+    "src": "/media/act-vine.webp",
+    "width": 1400,
+    "height": 1050,
+    "blur": "data:image/webp;base64,UklGRmQAAABXRUJQVlA4IFgAAAAQAgCdASoQAAwAA4BaJbACdAEWgZPB8R1oAP7DbhxRv0T06Ileivenh7J4uEW7lAzLvomcRtmxnx80ova6cEU/L5b992pc+PoPus+Wbl0Rd2yFDTUAQQAA",
+    "alt": "A climber stepping across hanging wooden rungs"
+  },
+  "act-hanging-bridge": {
+    "src": "/media/act-hanging-bridge.webp",
+    "width": 1400,
+    "height": 1050,
+    "blur": "data:image/webp;base64,UklGRmQAAABXRUJQVlA4IFgAAADQAQCdASoQAAwAA4BaJQBdgMV4eptUoAD+0qYYhzeZvi2Axvorh5UYjPKP/t182ngjQbwEXE+ZezEO5AOV8+sGGXiRhIyBcQWpYod741ed5o41PKnguAAA",
+    "alt": "A long hanging bridge over a green valley"
+  },
+  "act-burma-bridge": {
+    "src": "/media/act-burma-bridge.webp",
+    "width": 1400,
+    "height": 1051,
+    "blur": "data:image/webp;base64,UklGRloAAABXRUJQVlA4IE4AAADwAQCdASoQAAwAA4BaJagCw7DjaEOhrgAA/hc7yoCAEgVp4WFkF3YZ4XDlf8gP+3XfunPiw5WS4d1nRv8+Ec0RuVCYZGvYxX7jxxJaAAA=",
+    "alt": "Walkers crossing a narrow bridge high among trees"
+  },
+  "act-beam": {
+    "src": "/media/act-beam.webp",
+    "width": 1400,
+    "height": 1000,
+    "blur": "data:image/webp;base64,UklGRlYAAABXRUJQVlA4IEoAAADQAQCdASoQAAsAA4BaJZgCdACq/ufvsAD+tgO0pCHCD4LPbmF+CSMid1iEiIoDZuyn4IrDouDAFxRdUvWeHJKvT7eQe9KvZsAAAA==",
+    "alt": "A climber balancing on a high line against the sky"
+  },
+  "act-thrill": {
+    "src": "/media/act-thrill.webp",
+    "width": 1400,
+    "height": 933,
+    "blur": "data:image/webp;base64,UklGRlwAAABXRUJQVlA4IFAAAADQAQCdASoQAAsAA4BaJYwC7AB6thWOsAD+wFd3TQn6t4ySa6zzWsaB2/3ZRr/18h2ziyBfiPVm57KGA2XPNZNeOGc9nmlHQeVlyVf9nAAAAA==",
+    "alt": "Platforms and walkways of an adventure course in a forest"
+  },
+  "act-cricket": {
+    "src": "/media/act-cricket.webp",
+    "width": 1400,
+    "height": 1050,
+    "blur": "data:image/webp;base64,UklGRlYAAABXRUJQVlA4IEoAAADwAQCdASoQAAwAA4BaJbACdAEPQ5ap1VAA/vNcos930OtMPDM2PckKPp9aYqqUWhGwXrDoXKX/I1+R7KjrkObjd74vj7r7M/gAAA==",
+    "alt": "A batter and fielders on a green cricket ground"
+  },
+  "act-badminton": {
+    "src": "/media/act-badminton.webp",
+    "width": 1400,
+    "height": 933,
+    "blur": "data:image/webp;base64,UklGRkYAAABXRUJQVlA4IDoAAACQAQCdASoQAAsAA4BaJYgCdAB+qAAA/nFhNaHb5mCM9iLyia8+YG4cn2sWRUW7rT3Xyfpeq0m0pYAA",
+    "alt": "A badminton racket and shuttlecock"
+  },
+  "act-throwball": {
+    "src": "/media/act-throwball.webp",
+    "width": 1400,
+    "height": 1050,
+    "blur": "data:image/webp;base64,UklGRmoAAABXRUJQVlA4IF4AAAAwAgCdASoQAAwAA4BaJQBOgMWvufiUZkwuAAD88ahPgpdzDbkqQ88NY3sMRob5jigsjfFhXGG0xHppZagyAkopd+R/FT2uyIVTysDCRIyohp7OSFFfC6THMLOGAAAA",
+    "alt": "A yellow throwball ready for play"
+  },
+  "act-volleyball": {
+    "src": "/media/act-volleyball.webp",
+    "width": 1400,
+    "height": 1050,
+    "blur": "data:image/webp;base64,UklGRn4AAABXRUJQVlA4IHIAAACQAgCdASoQAAwAA4BaJbACdGaAEC+WOS09yWIMoAD+ucmuLKF9peplKtKgNSucWM9KOkA5eesDM/nC7fhWERhsu5cyoRCxAkMfPS++CKw67oTV6FYCot/VTbY/8dCDLeyW9qDi3bpO7PI5/pieiJ9/gAA=",
+    "alt": "Volleyball players in silhouette against an orange evening"
+  },
+  "act-swim": {
+    "src": "/media/act-swim.webp",
+    "width": 1400,
+    "height": 933,
+    "blur": "data:image/webp;base64,UklGRkYAAABXRUJQVlA4IDoAAADwAQCdASoQAAsAA4BaJbACdLoAAvkXoAAA/HkmsUeOlN4kjBQ3E9LWaqqd+20rGfIb+N8YTiXzAAAA",
+    "alt": "Palm reflections on clear blue pool water"
+  },
+  "act-boating": {
+    "src": "/media/act-boating.webp",
+    "width": 1400,
+    "height": 933,
+    "blur": "data:image/webp;base64,UklGRlIAAABXRUJQVlA4IEYAAADQAQCdASoQAAsAA4BaJZACdAENIp3fAAD+56QelIoMl2sDZuLYavfdUfUW04rnffCVycKwZLfA9XW5Vob44Ndt93RdIAAA",
+    "alt": "Small boats on a still lake"
+  },
+  "act-kayaking": {
+    "src": "/media/act-kayaking.webp",
+    "width": 1400,
+    "height": 1050,
+    "blur": "data:image/webp;base64,UklGRj4AAABXRUJQVlA4IDIAAACwAQCdASoQAAwAA4BaJQBOgCHmVlwAAOGdXtFDwJVQLHUBxiBVVNkDfiK0Diy+XgAAAA==",
+    "alt": "A person paddling a kayak on open water"
+  },
+  "act-banana": {
+    "src": "/media/act-banana.webp",
+    "width": 1400,
+    "height": 933,
+    "blur": "data:image/webp;base64,UklGRkAAAABXRUJQVlA4IDQAAABwAQCdASoQAAsAA4BaJaQAARLKAAD93bbYRiJpujJtBlcY0j8TQzlZj2/eR00bWIjoAAAA",
+    "alt": "Riders on a banana boat"
+  },
+  "act-standing": {
+    "src": "/media/act-standing.webp",
+    "width": 1400,
+    "height": 1050,
+    "blur": "data:image/webp;base64,UklGRlAAAABXRUJQVlA4IEQAAADQAQCdASoQAAwAA4BaJbACdAEOzUKCsAD+sCaCPUVrYPOtKNYxq+v2bk3RGg+oy2IrB++rePMHY/r7PM90Sl6tG0AAAA==",
+    "alt": "A water skier standing on the wake behind a boat"
+  },
+  "act-speedboat": {
+    "src": "/media/act-speedboat.webp",
+    "width": 1400,
+    "height": 1050,
+    "blur": "data:image/webp;base64,UklGRlAAAABXRUJQVlA4IEQAAADQAQCdASoQAAwAA4BaJZwAAvZPTh7xgAD+ZUKXPSnFmH97xM4njhFqoeRW40UkA27l0MF8CSemiQPe+wg9ODkFgQAAAA==",
+    "alt": "A speedboat crossing a lake past a rocky islet"
+  },
+  "act-jetski": {
+    "src": "/media/act-jetski.webp",
+    "width": 1400,
+    "height": 933,
+    "blur": "data:image/webp;base64,UklGRkgAAABXRUJQVlA4IDwAAADwAQCdASoQAAsAA4BaJaACdAD1a4wDAUAA/iTpVxszsejUayLTCp7RSUvuTpFqTU8hWr44XOeksYMgUAA=",
+    "alt": "A jet ski rider in silhouette on golden water"
+  },
+  "act-trekking": {
+    "src": "/media/act-trekking.webp",
+    "width": 1400,
+    "height": 1000,
+    "blur": "data:image/webp;base64,UklGRlAAAABXRUJQVlA4IEQAAADQAQCdASoQAAsAA4BaJYwAAtqEgFAiuAD+7LM8ILcE7FRxau1SHmgkSE0IV8Aa84BP6ctR3iogyD+UsliTUAgXaKAAAA==",
+    "alt": "Walkers on a trail through tall bamboo"
+  },
+  "mood-horizon-mirror": {
+    "src": "/media/mood-horizon-mirror.webp",
+    "width": 1920,
+    "height": 1280,
+    "blur": "data:image/webp;base64,UklGRkQAAABXRUJQVlA4IDgAAADwAQCdASoQAAsAA4BaJYwCdAEVJtDpggAAzh86427Zsew5EZeFR/scrKlRV3h8yhfa/5LpdXAAAA==",
+    "alt": "Clouds and a pale sky mirrored across still water to the horizon"
+  },
+  "mood-horizon-island": {
+    "src": "/media/mood-horizon-island.webp",
+    "width": 1920,
+    "height": 1080,
+    "blur": "data:image/webp;base64,UklGRlQAAABXRUJQVlA4IEgAAAAwAgCdASoQAAkAA4BaJbACdGuAAn5jmumIAADOJ2bYajZGHnvLmwbcKSUNGp1OL8//ZkqhLfyLrywPqYGsH8L/FtHQ7/yAAAA=",
+    "alt": "An orange sunset behind the silhouette of a small wooded island"
+  },
+  "mood-horizon-boat": {
+    "src": "/media/mood-horizon-boat.webp",
+    "width": 1920,
+    "height": 1440,
+    "blur": "data:image/webp;base64,UklGRloAAABXRUJQVlA4IE4AAADwAQCdASoQAAwAA4BaJbACdADcDmhx6gAA/qntKE/Z9tsU0ZTBXM8T4fHjAtlClmKKNXWy4+LhJSWmaW8hvMDku30vRE5vvViZpX2CgAA=",
+    "alt": "A low golden sun laying a path of light past a small boat"
+  },
+  "mood-dawn-kayak": {
+    "src": "/media/mood-dawn-kayak.webp",
+    "width": 1920,
+    "height": 1118,
+    "blur": "data:image/webp;base64,UklGRmgAAABXRUJQVlA4IFwAAADwAQCdASoQAAkAA4BaJbACdADcT8RsMlAA/u0tbhSPeB9BvCURz0rDJPJMFxhDwhJ5t/1Sq2gVTAcmxGM9ff5ouiFzl3jvvcFfwbcX38jTG3dDTnRfDhN78WAAAA==",
+    "alt": "A lone paddler in amber morning mist"
+  },
+  "mood-dawn-mist": {
+    "src": "/media/mood-dawn-mist.webp",
+    "width": 1920,
+    "height": 1080,
+    "blur": "data:image/webp;base64,UklGRkoAAABXRUJQVlA4ID4AAADQAQCdASoQAAkAA4BaJYwCdAC9VplscAD+wApSCoB2IO+2kOvBrZw5TSAf9F5R7Yyf1xOLaRxYtkXDU4AAAA==",
+    "alt": "Morning mist lifting off a quiet lake with reeds"
+  },
+  "mood-dusk-hills": {
+    "src": "/media/mood-dusk-hills.webp",
+    "width": 1920,
+    "height": 1295,
+    "blur": "data:image/webp;base64,UklGRlAAAABXRUJQVlA4IEQAAADwAQCdASoQAAsAA4BaJYwCdAEfkNcvKQAA/mpftRWYZN3rPlQhPeV43r2MlxV/SiemVuytCSXLsSIAmRADuhG1WhAAAA==",
+    "alt": "A rose-coloured evening sky over hills and calm water"
+  },
+  "mood-evening-boats": {
+    "src": "/media/mood-evening-boats.webp",
+    "width": 1920,
+    "height": 1280,
+    "blur": "data:image/webp;base64,UklGRl4AAABXRUJQVlA4IFIAAADwAQCdASoQAAsAA4BaJaACdACyZM90mEAA/nhU1yjgcgoAErvW0/dMvbV8mOFTz3FLvMj1F0JKNl7f4xO/h3Oip7a/q+JA1zmxtykzvIeZAAAA",
+    "alt": "Rowing boats under a clouded sunset sky"
+  },
+  "mood-evening-fire": {
+    "src": "/media/mood-evening-fire.webp",
+    "width": 1920,
+    "height": 1280,
+    "blur": "data:image/webp;base64,UklGRmwAAABXRUJQVlA4IGAAAADwAQCdASoQAAsAA4BaJbACdADQRaYNjQAA/viTjkbvhgtMMuSfswxhw5yXqC4LnReefODuDjH/fjnQtpPgtn0u/pdZi3+SHF3bIdeX6GalnZGgA0iruE3anmqmOQYAAAA=",
+    "alt": "A wood fire glowing in the dark"
+  },
+  "mood-evening-row": {
+    "src": "/media/mood-evening-row.webp",
+    "width": 1920,
+    "height": 1440,
+    "blur": "data:image/webp;base64,UklGRkoAAABXRUJQVlA4ID4AAADQAQCdASoQAAwAA4BaJaACdAEOZlsFUAD+mEwWOtgTEVHoOmkT7e6M0wpMDHPQdcHn4NKLF5S643Eb2TZgAA==",
+    "alt": "A rowing boat crossing rippled water in soft evening light"
+  },
+  "mood-golden-leaves": {
+    "src": "/media/mood-golden-leaves.webp",
+    "width": 1920,
+    "height": 1368,
+    "blur": "data:image/webp;base64,UklGRnQAAABXRUJQVlA4IGgAAABQAgCdASoQAAsAA4BaJbACdAYvXvImMiN0hQAA/vGAmwke5w3HBh6vhisfrsWICvCVlSm7Uz7N/xS5JcYSt8Tc8ApIrc7FCSu+AEIlv1n1e2OpxxtwwDcnV6NTNdUBaijMg6DSs0kAAA==",
+    "alt": "The low sun shining through a hanging branch of leaves"
+  },
+  "mood-golden-forest": {
+    "src": "/media/mood-golden-forest.webp",
+    "width": 1920,
+    "height": 1280,
+    "blur": "data:image/webp;base64,UklGRmQAAABXRUJQVlA4IFgAAADwAQCdASoQAAsAA4BaJbACdADDtRmRQIAA/gkOIhL9TQxPkszXtAMU4LuWuLvHZQkjCZDTamqhVLZHaukfGsHxF9ljDcnw+W94YU0nn6+aKjDBDdHOfAAA",
+    "alt": "Warm light falling between the trunks of a woodland"
+  },
+  "mood-golden-palms": {
+    "src": "/media/mood-golden-palms.webp",
+    "width": 1920,
+    "height": 1440,
+    "blur": "data:image/webp;base64,UklGRmIAAABXRUJQVlA4IFYAAADwAQCdASoQAAwAA4BaJQBOgCHfKnrmOAAA/vkXGq5fXgVkUP1S4JNXnc7LOjfjbjtoaDrwPtF/b6AWrLtLp16DXDCFbj7s3tHUJLBK5LhXtVoSij0AAA==",
+    "alt": "A red sun setting behind a stand of coconut palms"
+  },
+  "bg-home": {
+    "src": "/media/bg-home.webp",
+    "width": 720,
+    "height": 1280,
+    "blur": "data:image/webp;base64,UklGRs4AAABXRUJQVlA4IMIAAADQBACdASoQABwAPu1iqU2ppaOiMAgBMB2JQBOmUAnANpQgV2C/kxAmEOXm28Y6oAD+3ShNAsST2Z1oR9cFFtBcbOHfL2xjIh9dtA0nQvvovwCDyz9LvH5scBSqU+mqipvt2kKxOPDDRC/mk7ilu3r57slZTUJJi4p7Q6K6SEAMx2C0LUmootd9Ozijz8Od/71HVv7xbn5nYjdL0hogNHyDIiTmCcxtCtfH3ur5jVqoIJju9k9jq5aaSiYMwi37VLhAAA==",
+    "alt": ""
+  },
+  "bg-packages": {
+    "src": "/media/bg-packages.webp",
+    "width": 736,
+    "height": 1306,
+    "blur": "data:image/webp;base64,UklGRqwAAABXRUJQVlA4IKAAAAAwBACdASoQABwAPu1iqU2ppaOiMAgBMB2JYwATwBQZCSmxkD+u55e54qAA/u6iZ2oTkOMW5nW2YGFGvsDUREHF1zXotBXUhXZbUlix7rwwXuFQO173kBFb6HSbL/oUZ3c8LyLO+d559p0nQJS7rkEu9macyjW848IxSft2dBjBiikRjD2mofDX+Tmr7lB8qeYOk2CiEqvMHywtFBmAF8AA",
+    "alt": ""
+  },
+  "bg-staycation": {
+    "src": "/media/bg-staycation.webp",
+    "width": 1600,
+    "height": 848,
+    "blur": "data:image/webp;base64,UklGRjgAAABXRUJQVlA4ICwAAACwAQCdASoQAAgAA4BaJZQCw7EOJAMQAP7UMf64JJwrAvUbZBCJHThs/kAAAA==",
+    "alt": ""
+  },
+  "bg-stays": {
+    "src": "/media/bg-stays.webp",
+    "width": 736,
+    "height": 1308,
+    "blur": "data:image/webp;base64,UklGRmwAAABXRUJQVlA4IGAAAADwAwCdASoQABwAPu1iqU2ppaQiMAgBMB2JZwDDNCHE1K6JGysYw6zYAP7yqUZvro070VrPZlm/F9aGh0XK/UGRp1naksThPzY7rpUZ0BKUg338mkww4B2rpbKQGCf5AAA=",
+    "alt": ""
+  },
+  "bg-about": {
+    "src": "/media/bg-about.webp",
+    "width": 1600,
+    "height": 1067,
+    "blur": "data:image/webp;base64,UklGRlQAAABXRUJQVlA4IEgAAADwAQCdASoQAAsAA4BaJagCdAC92CTMiAAA8NU5GT1oZdkDyNjfWR3t1UAo1zoccPeZe+OZv4nwH6YAApltalHDusraYO3QAAA=",
+    "alt": ""
+  },
+  "bg-adventure": {
+    "src": "/media/bg-adventure.webp",
+    "width": 1152,
+    "height": 2048,
+    "blur": "data:image/webp;base64,UklGRnYAAABXRUJQVlA4IGoAAAAQBACdASoQABwAPu1kqU2ppaOiMAgBMB2JYwAAUiGuQOxCiroIHadIAAD+7p0rVs+KtsewgGXytehpHvtHPXUb/kgTRA9ATtVpjDY80wyGfeGyvMiMWnNcli1C1LmlIVLiiSu1U5gha4AA",
+    "alt": ""
+  },
+  "bg-dining": {
+    "src": "/media/bg-dining.webp",
+    "width": 1200,
+    "height": 2133,
+    "blur": "data:image/webp;base64,UklGRoAAAABXRUJQVlA4IHQAAAAQBACdASoQABwAPu1iqU2ppaOiMAgBMB2JQBfnBCmqg5JmytT9YFrAAAD+8NLUn9gqXzxbs388k5hofB+UDYO/cnFWwPgZEDWPEX0YX9BcH8nSMmug9LphSR4MSQ8IJQuxwzRk3OwOr8+noJmCRP5UcVZAAA==",
+    "alt": ""
+  },
+  "bg-stories": {
+    "src": "/media/bg-stories.webp",
+    "width": 736,
+    "height": 1307,
+    "blur": "data:image/webp;base64,UklGRn4AAABXRUJQVlA4IHIAAAAQBACdASoQABwAPu1Ct1apoqakGAEwHYlnALToIdyn3/lzc5DX0cDrAAD+7GfcqPCFKb4vEwJFm0m7yysrnA+bTdD0Djaplk/SyoVerjN2rlCfv1DqevRr/QrrNDKAV5dQA6h1GxT53cxHlneBjHcAAAA=",
+    "alt": ""
+  },
+  "bg-faq": {
+    "src": "/media/bg-faq.webp",
+    "width": 1600,
+    "height": 900,
+    "blur": "data:image/webp;base64,UklGRkgAAABXRUJQVlA4IDwAAADwAQCdASoQAAkAA4BaJYgCdAELT0b4/AAA/t9ZhJ9VMf2Cde3R5JCED/165dKEIo7L1w6HaMz6FX7dgAA=",
+    "alt": ""
+  },
+  "bg-contact": {
+    "src": "/media/bg-contact.webp",
+    "width": 736,
+    "height": 1308,
+    "blur": "data:image/webp;base64,UklGRpAAAABXRUJQVlA4IIQAAADwAwCdASoQABwAPu1iqU2ppaOiMAgBMB2JYwAAWyA78amdJ0waCyKAAP7NhdDB4E2pp/KyO1//TiNlj3k2Q7/gAQi317oeGeXDYB35+CTauRYjte9uOfGkCn606YTIr+nn1otrcjMmkLu8W6WUmAzpClS2qhnKfcGk2/+DOdGI2hHBgAA=",
+    "alt": ""
+  },
+  "bg-gallery": {
+    "src": "/media/bg-gallery.webp",
+    "width": 1600,
+    "height": 1200,
+    "blur": "data:image/webp;base64,UklGRlIAAABXRUJQVlA4IEYAAAAQAgCdASoQAAwAA4BaJaACdAEekqQ043AAAP7WEHc01uIaMBhwCl76DHww3Z8ldu7ji/bnCq7NxQ1NqvtrDXf4hWWBCAAA",
+    "alt": ""
+  },
+  "bg-legal": {
+    "src": "/media/bg-legal.webp",
+    "width": 1600,
+    "height": 1067,
+    "blur": "data:image/webp;base64,UklGRk4AAABXRUJQVlA4IEIAAABQAgCdASoQAAsAA4BaJbACdLoAAzfYUpgm8AAA/NMNBzC3wYt4fZY9mTlT5GXm2jC+iab4/ra+1LFwR8XIgpEsAAA=",
+    "alt": ""
+  },
+  "bg-footer": {
+    "src": "/media/bg-footer.webp",
+    "width": 1600,
+    "height": 1200,
+    "blur": "data:image/webp;base64,UklGRkgAAABXRUJQVlA4IDwAAADQAQCdASoQAAwAA4BaJQBOgCHPLXMCAAD+W3/r3VtWm0az2CmRkgPS4yROXPF8nZOQOraYUGOXMIQAAAA=",
+    "alt": ""
+  },
+  "pool-wide": {
+    "src": "/media/pool-wide.webp",
+    "width": 1500,
+    "height": 920,
+    "blur": "data:image/webp;base64,UklGRmYAAABXRUJQVlA4IFoAAADQAQCdASoQAAoAA4BaJQBOgCHaw6IwRAD+h93ExEYBwDgGiRzavvnQode5Bxx9YPYojbuOc+cUHYFO6I4/I/6T8CsobzURYvXJoP3NwpzNeSJqUHABj6ckMAA=",
+    "alt": "The blue-tiled swimming pool and its steps among coconut palms"
+  },
+  "hero-house-wide": {
+    "src": "/media/hero-house-wide.webp",
+    "width": 2574,
+    "height": 1448,
+    "blur": "data:image/webp;base64,UklGRlgAAABXRUJQVlA4IEwAAADwAQCdASoQAAkAA4BaJbACdGuAAj6pVVAA/mRomI+i1iqYin92FmPAXVHd1xgbEUv8rnPbxtcF8OTbtaLjo+kC/I+iqDgDGQQwcAAA",
+    "alt": "Maison de Verre, a tall A-frame glass house with a dark tiled roof under a blue sky"
+  },
+  "hero-house-tall": {
+    "src": "/media/hero-house-tall.webp",
+    "width": 1086,
+    "height": 2226,
+    "blur": "data:image/webp;base64,UklGRq4AAABXRUJQVlA4IKIAAACwBACdASoQACEAPu1cqE2ppKOiNVgIATAdiWwAnTKAJbAtB4994BncfEpqBflsAP6NeoZglUSd+AgptGbngrMB7JL3360GPuZkjFJ8JctGHbnPV479MwBBYe5PqK5gbXyLrIefr3Au2m+jWWnbxicvhum2RM/FnLeSdZmI2c7IRzbGBU6G0lxkNV2eRiI3T96DAfp0VZk0eHHKLZd3nYGOwAA=",
+    "alt": "Maison de Verre, a tall A-frame glass house with a dark tiled roof under a blue sky"
+  },
+  "about-bloom": {
+    "src": "/media/about-bloom.webp",
+    "width": 720,
+    "height": 1280,
+    "blur": "data:image/webp;base64,UklGRtIAAABXRUJQVlA4IMYAAADQBACdASoQABwAPu1iqU2ppaOiMAgBMB2JQBOmUAnANo+hGU26HrnnM9/66h2m4AD+3ShM+UQxPahWmCzxWM/MG7UeH8CO6o0S+N1jUya9CQ1aQTAypkQ0u2WD81VPTVnhrMseQDCSHL0tk6aOBwXmmpc+e3NnN7p3+2qjnTtk4A0BxXb5CFcPTKdvzR81tTZOTBETOy3u6NXhmdWfZceD3UtY/umZDmhMVAAbmJchaZpz4Yv+HZuhdWiHJPhc6ZQzg2l/AAA=",
+    "alt": "Bougainvillea in bloom against the evening sun"
+  },
+  "hero-poster": {
+    "src": "/media/hero-poster.webp",
+    "width": 1920,
+    "height": 1080,
+    "blur": "data:image/webp;base64,UklGRlIAAABXRUJQVlA4IEYAAADwAQCdASoQAAkAA4BaJZQAAt48tu2n4sAA/ALUEkl57GyxQwhQxZVQwzpww8oeaRwVbOF6XblfphALGi4yoMixlyYXLdAA",
+    "alt": "Palm fronds framing the still lake and a dark hill ridge at dusk"
+  },
+  "hero-poster-mobile": {
+    "src": "/media/hero-poster-mobile.webp",
+    "width": 900,
+    "height": 1600,
+    "blur": "data:image/webp;base64,UklGRo4AAABXRUJQVlA4IIIAAAAQBACdASoQABwAPu1iqU2ppaOiMAgBMB2JZgCdMoAB9F7r8uW7aILVQAD+5arMBhGahQDIbG7+tZvOZ8QqlqUMoSmL6ne+PaanRrVJ6xGeAI6UX6Pm53fkCFCXAEMy/z+q6Pbdt+TcBtXO87bK1UQHgWJHlTroagGcNrSfz8ycAAAA",
+    "alt": "Pink and violet dusk settling over the lake and its grassy edge"
+  },
+  "hero-blur": {
+    "src": "/media/hero-blur.webp",
+    "width": 480,
+    "height": 270,
+    "blur": "data:image/webp;base64,UklGRlAAAABXRUJQVlA4IEQAAADwAQCdASoQAAkAA4BaJZQCw7EPhSfYiAAA/ALUEklesnRQ0ghCroo6dOKD3xDrbvKvJQunK9oCgB8v2x+/mUrGxgAAAA==",
+    "alt": ""
+  },
+  "film-poster": {
+    "src": "/media/film-poster.webp",
+    "width": 1600,
+    "height": 900,
+    "blur": "data:image/webp;base64,UklGRlgAAABXRUJQVlA4IEwAAADQAQCdASoQAAkAA4BaJYgCdAD0nTMSHgD9tzjOgSNvt8q0FnBGqEUz/00/thTX72zGtJkoCYZR0tcTAmMK05Uel3E1x3Wu0dUjAAAA",
+    "alt": "Golden evening sky over the lake, with a wooded hill and a boat near the far shore"
+  }
+}
